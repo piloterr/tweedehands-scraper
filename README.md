@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [2dehands Ad API](#2dehands-ad-api) | `/v2/tweedehands/ad` | 2 | Read one 2dehands ad, including its price, location, date, description, images, and seller. |
-| [2dehands Search API](#2dehands-search-api) | `/v2/tweedehands/search` | 2 | List 2dehands classifieds for a keyword or a search URL, with price, location, and the date the card shows. |
+| [2dehands Ad API](#2dehands-ad-api) | `/v2/tweedehands/ad` | 200 | Read one 2dehands ad, including its price, location, date, description, images, and seller. |
+| [2dehands Search API](#2dehands-search-api) | `/v2/tweedehands/search` | 200 | List 2dehands classifieds for a keyword or a search URL, with price, location, and the date the card shows. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one 2dehands ad, including its price, location, date, description, images, and seller.
 
-`GET | POST https://api.piloterr.com/v2/tweedehands/ad` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/tweedehands/ad` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -186,7 +186,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List 2dehands classifieds for a keyword or a search URL, with price, location, and the date the card shows.
 
-`GET | POST https://api.piloterr.com/v2/tweedehands/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/tweedehands/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -369,7 +369,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/tweedehands/ad` **2**, `/v2/tweedehands/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/tweedehands/ad` **200**, `/v2/tweedehands/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the 2dehands API return?
 
